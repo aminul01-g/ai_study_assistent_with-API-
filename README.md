@@ -61,8 +61,8 @@ Follow these steps to get the application running on your local machine.
 
 1.  **Clone the repository:**
     ```sh
-    git clone [https://github.com/your-username/ai-study-assistant.git](https://github.com/your-username/ai-study-assistant.git)
-    cd ai-study-assistant
+    git clone https://github.com/aminul01-g/ai_study_assistent_with-API-.git
+    cd ai_study_assistent_with-API-
     ```
 
 2.  **Install the required Python package:**
